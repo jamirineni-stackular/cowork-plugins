@@ -1,0 +1,26 @@
+{
+  "name": "@jamirineni-stackular/mcp-yopmail-tools",
+  "version": "1.0.0",
+  "description": "MCP server for disposable YOPmail emails — generate temp addresses, read inboxes, wait for verification emails, extract OTP codes.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "mcp-yopmail-tools": "src/index.mjs"
+  },
+  "keywords": ["mcp", "yopmail", "email", "disposable", "otp", "mcp-server"],
+  "author": "Jay Amirineni <jay@stackular.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jamirineni-stackular/cowork-plugins",
+    "directory": "packages/mcp-yopmail-tools"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.22.0",
+    "easy-yopmail": "*"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

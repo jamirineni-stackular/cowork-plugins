@@ -1,0 +1,25 @@
+{
+  "name": "@jamirineni-stackular/mcp-adb-tools",
+  "version": "1.0.0",
+  "description": "MCP server for Android Debug Bridge (ADB) — list devices, run shell commands, capture logs, install APKs, take screenshots, and more.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "mcp-adb-tools": "src/index.mjs"
+  },
+  "keywords": ["mcp", "adb", "android", "debug", "mcp-server"],
+  "author": "Jay Amirineni <jay@stackular.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jamirineni-stackular/cowork-plugins",
+    "directory": "packages/mcp-adb-tools"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.22.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
